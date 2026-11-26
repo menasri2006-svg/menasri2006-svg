@@ -227,7 +227,7 @@ An Android bookstore application with a Node.js and MongoDB backend.
 
 - 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/menasri-v-069095328)
 - 💻 **GitHub:** [menasri2006-svg](https://github.com/menasri2006-svg)
-- 🌐 **Portfolio:** [Add Portfolio URL]
+- 🌐 **Portfolio:** https://portfolio-ai-engineer-iota.vercel.app/
 - 📧 **Email:** menasri2006@gmail.com
 
 ---
